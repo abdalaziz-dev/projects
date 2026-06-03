@@ -1,0 +1,22 @@
+body{
+    background-color:lightblue;
+    background-image: url("");
+    background-position: center;
+}
+.parent{
+    color: rgb(175, 63, 63);
+    font-size: larger;
+    text-align: center;
+    background-color: lightgreen;
+    opacity: 1;
+}
+.demo{
+    width: 200px;
+    height: 200px;
+    background-color: royalblue;
+    margin-left: auto;
+    margin-right: auto;
+    color: whitesmoke;
+    position: relative;
+    top: 100p
+}
